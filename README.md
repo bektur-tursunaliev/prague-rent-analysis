@@ -1,6 +1,3 @@
-# prague-rent-analysis
-Rental price analysis by district in Prague using Python, pandas and SQL
-
 # Prague Rent Analysis
 
 Analysis of median rental prices by district in Prague (Prague 1–10)
