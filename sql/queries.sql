@@ -10,3 +10,8 @@ FROM rent
 GROUP BY district
 ORDER BY avg_rent_czk ASC;
 -- (GROUP BY groups rows by district, then AVG calculates the average rent for each group)
+
+-- Cheapest districts by price per square metre
+SELECT DISTINCT district, rent_per_m2_czk
+FROM rent
+ORDER BY rent_per_m2_czk ASC;
