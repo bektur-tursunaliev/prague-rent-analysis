@@ -27,3 +27,7 @@ ORDER BY avg_rent_czk ASC
 print(pd.read_sql(query2, conn))
 
 # I load a CSV with pandas, store it in SQLite, and run SQL queries to analyse rent by district.
+
+# Cheapest district by price per square metre
+per_m2 = df.drop_duplicates("district").sort_values("rent_per_m2_czk")
+print(per_m2[["district", "rent_per_m2_czk"]].to_string(index=False))
