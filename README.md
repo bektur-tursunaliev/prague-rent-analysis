@@ -26,15 +26,18 @@ Queries are in `sql/queries.sql`:
 
 1. Cheapest districts for a 2+kk flat
 2. Average rent by district (GROUP BY)
+3. Cheapest districts by price per square metre (DISTINCT)
 
 ## Key findings
 
 - Cheapest 2+kk: Prague 10 — 23,250 CZK/month
 - Most expensive 2+kk: Prague 1 — 32,450 CZK/month
 - A 2+kk in Prague 10 is about 9,200 CZK/month cheaper than in Prague 1
+- Cheapest price per square metre: Prague 6 — 436 CZK/m²
 
 ## How to run
 
 ```bash
 pip install pandas
 python analysis.py
+```
