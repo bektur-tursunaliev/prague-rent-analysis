@@ -31,3 +31,7 @@ print(pd.read_sql(query2, conn))
 # Cheapest district by price per square metre
 per_m2 = df.drop_duplicates("district").sort_values("rent_per_m2_czk")
 print(per_m2[["district", "rent_per_m2_czk"]].to_string(index=False))
+
+# Average rent by layout
+by_layout = df.groupby("layout")["rent_czk"].mean().round(0)
+print(by_layout)
