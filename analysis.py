@@ -35,3 +35,8 @@ print(per_m2[["district", "rent_per_m2_czk"]].to_string(index=False))
 # Average rent by layout
 by_layout = df.groupby("layout")["median_rent_czk"].mean().round(0)
 print(by_layout)
+
+# Price gap between the cheapest and most expensive 2+kk
+two_kk = df[df["layout"] == "2+kk"]
+gap = two_kk["median_rent_czk"].max() - two_kk["median_rent_czk"].min()
+print(f"2+kk price gap between districts: {gap:,.0f} CZK/month")
