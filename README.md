@@ -35,6 +35,7 @@ Queries are in `sql/queries.sql`:
 - A 2+kk in Prague 10 is about 9,200 CZK/month cheaper than in Prague 1
 - Cheapest price per square metre: Prague 6 — 436 CZK/m²
 - Average rent by layout: 1+kk 19,065 CZK, 2+kk 25,972 CZK, 3+kk 35,457 CZK
+- The 2+kk gap between the cheapest and most expensive district is 9,200 CZK/month, about 40% on top of the Prague 10 price
 
 ## How to run
 
