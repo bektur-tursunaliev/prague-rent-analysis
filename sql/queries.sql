@@ -15,3 +15,9 @@ ORDER BY avg_rent_czk ASC;
 SELECT DISTINCT district, rent_per_m2_czk
 FROM rent
 ORDER BY rent_per_m2_czk ASC;
+
+-- Average rent by layout across districts
+SELECT layout, ROUND(AVG(median_rent_czk), 0) AS avg_rent_czk
+FROM rent
+GROUP BY layout
+ORDER BY avg_rent_czk ASC;
