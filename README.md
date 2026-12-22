@@ -27,6 +27,7 @@ Queries are in `sql/queries.sql`:
 1. Cheapest districts for a 2+kk flat
 2. Average rent by district (GROUP BY)
 3. Cheapest districts by price per square metre (DISTINCT)
+4. Average rent by layout (GROUP BY)
 
 ## Key findings
 
