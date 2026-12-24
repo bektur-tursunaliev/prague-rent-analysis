@@ -21,3 +21,14 @@ SELECT layout, ROUND(AVG(median_rent_czk), 0) AS avg_rent_czk
 FROM rent
 GROUP BY layout
 ORDER BY avg_rent_czk ASC;
+
+-- Districts where a 2+kk is cheaper than the Prague average for 2+kk
+SELECT district, median_rent_czk
+FROM rent
+WHERE layout = '2+kk'
+  AND median_rent_czk < (
+      SELECT AVG(median_rent_czk)
+      FROM rent
+      WHERE layout = '2+kk'
+  )
+ORDER BY median_rent_czk ASC;
