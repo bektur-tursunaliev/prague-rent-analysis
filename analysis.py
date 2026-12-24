@@ -40,3 +40,17 @@ print(by_layout)
 two_kk = df[df["layout"] == "2+kk"]
 gap = two_kk["median_rent_czk"].max() - two_kk["median_rent_czk"].min()
 print(f"2+kk price gap between districts: {gap:,.0f} CZK/month")
+
+# Districts where a 2+kk is cheaper than the Prague average for 2+kk
+query5 = """
+SELECT district, median_rent_czk
+FROM rent
+WHERE layout = '2+kk'
+  AND median_rent_czk < (
+      SELECT AVG(median_rent_czk)
+      FROM rent
+      WHERE layout = '2+kk'
+  )
+ORDER BY median_rent_czk ASC
+"""
+print(pd.read_sql(query5, conn))
