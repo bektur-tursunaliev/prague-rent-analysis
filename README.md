@@ -30,6 +30,7 @@ Queries are in `sql/queries.sql`:
 4. Average rent by layout (GROUP BY)
 5. Districts below the average 2+kk rent (subquery)
 6. Price category by district for a 2+kk flat (CASE WHEN)
+7. Number of districts in each price category (COUNT with CASE WHEN)
 
 ## Key findings
 
