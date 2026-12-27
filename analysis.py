@@ -54,3 +54,19 @@ WHERE layout = '2+kk'
 ORDER BY median_rent_czk ASC
 """
 print(pd.read_sql(query5, conn))
+
+# Price category of each district for a 2+kk flat (CASE WHEN)
+query6 = """
+SELECT
+    district,
+    median_rent_czk,
+    CASE
+        WHEN median_rent_czk < 24000 THEN 'budget'
+        WHEN median_rent_czk <= 28000 THEN 'mid-range'
+        ELSE 'premium'
+    END AS price_category
+FROM rent
+WHERE layout = '2+kk'
+ORDER BY median_rent_czk ASC
+"""
+print(pd.read_sql(query6, conn))
