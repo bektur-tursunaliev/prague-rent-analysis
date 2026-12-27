@@ -45,3 +45,16 @@ SELECT
 FROM rent
 WHERE layout = '2+kk'
 ORDER BY median_rent_czk ASC;
+
+-- Number of districts in each 2+kk price category (COUNT with CASE WHEN)
+SELECT
+    CASE
+        WHEN median_rent_czk < 24000 THEN 'budget'
+        WHEN median_rent_czk <= 28000 THEN 'mid-range'
+        ELSE 'premium'
+    END AS price_category,
+    COUNT(*) AS district_count
+FROM rent
+WHERE layout = '2+kk'
+GROUP BY price_category
+ORDER BY MIN(median_rent_czk) ASC;
