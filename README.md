@@ -41,6 +41,7 @@ Queries are in `sql/queries.sql`:
 - Average rent by layout: 1+kk 19,065 CZK, 2+kk 25,972 CZK, 3+kk 35,457 CZK
 - The 2+kk gap between the cheapest and most expensive district is 9,200 CZK/month, about 40% on top of the Prague 10 price
 - 5 of 10 districts are below the average 2+kk rent (25,972 CZK): Prague 10, Prague 4, Prague 6, Prague 9 and Prague 5
+- By 2+kk price category: 4 districts are budget (under 24,000 CZK), 4 are mid-range (24,000-28,000 CZK) and 2 are premium (over 28,000 CZK: Prague 2 and Prague 1)
 
 ## How to run
 
