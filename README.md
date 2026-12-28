@@ -52,4 +52,5 @@ Price categories: budget under 24,000 CZK, mid-range 24,000–28,000 CZK, premiu
 ```bash
 pip install pandas
 python analysis.py
+Requires Python 3.10 or newer.
 ```
