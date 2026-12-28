@@ -3,6 +3,7 @@
 Analysis of median rental prices by district in Prague (Prague 1–10)
 using Python, pandas and SQL.
 
+![Median 2+kk rent by Prague district](rent-chart.png)
 ## Project goal
 
 Find which Prague districts are the cheapest and most expensive
